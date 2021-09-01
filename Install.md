@@ -5,15 +5,15 @@ PCE emulate IBM PC5150.
 The following hardware [is included](http://www.hampa.ch/pce/pce-ibmpc.html):
 * CPU (8088, 8086, 80188 or 80186)
 * BIOS (any provided)
-* 8237 DMAC
-* 8250 UART
-* 8253 PIT 	Only counting modes 0, 2 and 3 are supported at this time
-* 8255 PPI
-* 8259 PIC
+* 8237 DMAC (DMA controller)
+* 8250 UART (to serial port)
+* 8253 PIT 	(timers) Only counting modes 0, 2 and 3 are supported at this time
+* 8255 PPI (I/O bus ?)
+* 8259 PIC (interrupt controller)
 * Video (cards are: MDA, CGA, Plantronics ColorPlus, Wyse 700, HGC, EGA, VGA)
-* EMS
-* XMS
-* FDC
+* EMS (?)
+* XMS (extended memory)
+* FDC (floppy controller)
 * Hard disk
 * Speaker
 * Mouse
