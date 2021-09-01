@@ -1,7 +1,28 @@
 ## PCE 
 
+PCE emulate IBM PC5150.
+
+The following hardware [is included](http://www.hampa.ch/pce/pce-ibmpc.html):
+* CPU (8088, 8086, 80188 or 80186)
+* BIOS (any provided)
+* 8237 DMAC
+* 8250 UART
+* 8253 PIT 	Only counting modes 0, 2 and 3 are supported at this time
+* 8255 PPI
+* 8259 PIC
+* Video (cards are: MDA, CGA, Plantronics ColorPlus, Wyse 700, HGC, EGA, VGA)
+* EMS
+* XMS
+* FDC
+* Hard disk
+* Speaker
+* Mouse
+* Parallel Port (output is written to a file)
+* Serial Port 	
+
+
 ### Install PCE
-Dowaload and extract [source](http://www.hampa.ch/pub/pce/pre/pce-20210822-a44e8472/pce-20210822-a44e8472.tar.gz)
+Download and extract [source](http://www.hampa.ch/pub/pce/pre/pce-20210822-a44e8472/pce-20210822-a44e8472.tar.gz)
 
 Compile it
 ```shell
@@ -10,6 +31,8 @@ make
 sudo make install
 pce-ibmpc -V
 ```
+
+Read keymap in `docs/keys`
 
 ### Get MINIX source 
 
