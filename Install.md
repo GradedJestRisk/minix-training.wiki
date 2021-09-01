@@ -5,7 +5,7 @@
 http://www.hampa.ch/pub/pce/pre/pce-20210822-a44e8472/pce-20210822-a44e8472.tar.gz
 
 ```shell
-configure –prefix=<TARGET_FOLDER>
+./configure –prefix=<TARGET_FOLDER>
 make
 make install
 ```
